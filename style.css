@@ -1,0 +1,431 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #fffdfb;
+  color: #382a30;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.header {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fffdfb;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #f2e8eb;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logo small {
+  color: #b47d91;
+}
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #c99b79;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #a8795d;
+  font-family: "Playfair Display", serif;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  font-size: 12px;
+}
+
+nav a:hover {
+  color: #b47d91;
+}
+
+#menuToggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 70px 9%;
+  min-height: 580px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+  background: linear-gradient(110deg, #fbf1f3, #fff9f7);
+}
+
+.eyebrow {
+  color: #a77c88;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 6vw, 70px);
+  line-height: 1.1;
+}
+
+h1 em, h2 em {
+  color: #b57e91;
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 420px;
+  color: #776970;
+  line-height: 1.9;
+  font-size: 14px;
+  margin: 25px 0;
+}
+
+.button {
+  display: inline-block;
+  background: #382a30;
+  color: white;
+  padding: 16px 22px;
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #60434f;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 48% 48% 2px 2px;
+  box-shadow: 15px 15px 0 #e8cfd7;
+}
+
+.intro {
+  background: #382a30;
+  color: #f9e9ee;
+  text-align: center;
+  padding: 25px;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.section {
+  padding: 90px 9%;
+}
+
+h2 {
+  font-size: clamp(36px, 4vw, 52px);
+}
+
+.section-description {
+  color: #887a80;
+  font-size: 13px;
+  margin: 15px 0 25px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.filter {
+  padding: 10px 18px;
+  border: 1px solid #eadde1;
+  background: transparent;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  background: #ead2da;
+  border-color: #ead2da;
+}
+
+.style-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.style-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.style-card h3 {
+  font: 600 19px "Playfair Display", serif;
+  margin-top: 14px;
+}
+
+.style-card p {
+  color: #95858b;
+  font-size: 11px;
+  margin: 7px 0 12px;
+}
+
+.choose {
+  padding: 10px 13px;
+  border: 1px solid #e7d7dd;
+  background: white;
+  color: #60434f;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.disclaimer {
+  color: #95858b;
+  font-size: 10px;
+  margin-top: 25px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f7eaee;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  display: block;
+}
+
+.about-content {
+  padding: 55px 12%;
+}
+
+.about-content h2 {
+  line-height: 1.2;
+}
+
+.about-content > p:not(.eyebrow) {
+  color: #7e6d75;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 24px 0;
+}
+
+.text-link {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.booking {
+  display: grid;
+  grid-template-columns: .85fr 1fr;
+  gap: 9%;
+  background: #fffdfb;
+}
+
+.booking-heading > p:not(.eyebrow) {
+  color: #82737a;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 22px;
+}
+
+form {
+  background: #f9f0f2;
+  padding: 30px;
+}
+
+form h3 {
+  font: 600 25px "Playfair Display", serif;
+  margin-bottom: 22px;
+}
+
+form label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 15px 0 7px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eadde1;
+  background: white;
+  font: 12px "DM Sans", sans-serif;
+  outline-color: #c999aa;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.form-note {
+  font-size: 10px;
+  color: #998990;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.contact {
+  background: #ead2da;
+}
+
+.contact > p:not(.eyebrow) {
+  margin: 20px 0;
+  color: #705d66;
+  font-size: 13px;
+}
+
+footer {
+  padding: 30px 9%;
+  background: #382a30;
+  color: #f9e9ee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+footer p, footer > small {
+  font-size: 10px;
+  color: #d2b9c2;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    padding: 55px 7%;
+  }
+
+  .style-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .style-card img {
+    height: 250px;
+  }
+
+  .section {
+    padding: 70px 7%;
+  }
+
+  .booking {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    height: 70px;
+    padding: 0 6%;
+  }
+
+  #menuToggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 50px 7%;
+  }
+
+  .hero-image img {
+    height: 330px;
+  }
+
+  .style-grid {
+    gap: 20px 12px;
+  }
+
+  .style-card img {
+    height: 210px;
+  }
+
+  .about, .booking {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 300px;
+  }
+
+  .about-content {
+    padding: 45px 7%;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  form {
+    padding: 22px 16px;
+  }
+
+  footer {
+    padding: 25px 7%;
+  }
+}
