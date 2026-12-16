@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8edf0">
+  <title>Christine's Hairven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">
+    <span class="logo-icon">CH</span>
+    <span>CHRISTINE'S<br><small>HAIRVEN</small></span>
+  </a>
+
+  <button id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#styles">Hairstyles</a>
+    <a href="#about">About</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">YOUR BEAUTY, OUR PASSION</p>
+    <h1>Beauty that feels<br><em>like you.</em></h1>
+    <p>Beautiful braids, thoughtful styling and a salon experience made to leave you feeling confident.</p>
+    <a class="button" href="#styles">Explore Hairstyles ↗</a>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=1000&q=85" alt="Hair and beauty inspiration">
+  </div>
+</section>
+
+<section class="intro">
+  BEAUTY ✳ BRAIDS ✳ CONFIDENCE ✳ YOUR STYLE
+</section>
+
+<section class="section" id="styles">
+  <p class="eyebrow">FIND YOUR NEXT LOOK</p>
+  <h2>Styles made to <em>shine.</em></h2>
+  <p class="section-description">Explore our hairstyle inspirations and select your preferred look.</p>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">All styles</button>
+    <button class="filter" data-filter="braids">Braids</button>
+    <button class="filter" data-filter="cornrows">Cornrows</button>
+    <button class="filter" data-filter="twists">Twists</button>
+  </div>
+
+  <div class="style-grid">
+    <article class="style-card" data-category="cornrows">
+      <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=85" alt="Cornrows hairstyle inspiration">
+      <h3>Cornrows</h3>
+      <p>Neat and timeless braided patterns.</p>
+      <button class="choose" data-style="Cornrows">Choose this style ↗</button>
+    </article>
+
+    <article class="style-card" data-category="braids">
+      <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=85" alt="Braids hairstyle inspiration">
+      <h3>Knotless Braids</h3>
+      <p>Lightweight and versatile.</p>
+      <button class="choose" data-style="Knotless Braids">Choose this style ↗</button>
+    </article>
+
+    <article class="style-card" data-category="braids">
+      <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?auto=format&fit=crop&w=700&q=85" alt="Braided hairstyle inspiration">
+      <h3>Fulani Braids</h3>
+      <p>A beautiful statement style.</p>
+      <button class="choose" data-style="Fulani Braids">Choose this style ↗</button>
+    </article>
+
+    <article class="style-card" data-category="twists">
+      <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=85" alt="Hair styling inspiration">
+      <h3>Twists</h3>
+      <p>Soft texture and effortless beauty.</p>
+      <button class="choose" data-style="Twists">Choose this style ↗</button>
+    </article>
+  </div>
+  <p class="disclaimer">These are hairstyle inspirations, not verified examples of the salon's work. Prices are available on request.</p>
+</section>
+
+<section class="about" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85" alt="Hair salon inspiration">
+  </div>
+  <div class="about-content">
+    <p class="eyebrow">WELCOME TO YOUR HAIRVEN</p>
+    <h2>It's more than a hairstyle. <em>It's how you feel.</em></h2>
+    <p>At Christine's Hairven, every appointment is an opportunity to express your style. From everyday elegance to a fresh statement look, we're here to help you find a style you love.</p>
+    <a href="#booking" class="text-link">Book your appointment →</a>
+  </div>
+</section>
+
+<section class="booking section" id="booking">
+  <div class="booking-heading">
+    <p class="eyebrow">LET'S GET YOU BOOKED</p>
+    <h2>Your next look is just a <em>message away.</em></h2>
+    <p>Send your preferred style and appointment date. The salon will confirm availability and price.</p>
+  </div>
+
+  <form id="bookingForm">
+    <h3>Request an appointment</h3>
+
+    <label for="name">Your name</label>
+    <input id="name" name="name" required placeholder="Your full name">
+
+    <label for="phone">WhatsApp number</label>
+    <input id="phone" name="phone" type="tel" required placeholder="+234...">
+
+    <label for="style">Preferred hairstyle</label>
+    <select id="style" name="style" required>
+      <option value="">Choose hairstyle</option>
+      <option>Cornrows</option>
+      <option>Knotless Braids</option>
+      <option>Fulani Braids</option>
+      <option>Twists</option>
+      <option>I'd like a recommendation</option>
+    </select>
+
+    <div class="form-row">
+      <div>
+        <label for="date">Preferred date</label>
+        <input id="date" name="date" type="date" required>
+      </div>
+      <div>
+        <label for="time">Preferred time</label>
+        <select id="time" name="time" required>
+          <option value="">Choose time</option>
+          <option>Morning</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+        </select>
+      </div>
+    </div>
+
+    <label for="notes">Extra details</label>
+    <textarea id="notes" name="notes" rows="3" placeholder="Any additional details..."></textarea>
+
+    <button type="submit" class="button submit">Send booking request ↗</button>
+    <p class="form-note">Your appointment is not confirmed until the salon replies.</p>
+  </form>
+</section>
+
+<section class="contact section" id="contact">
+  <p class="eyebrow">SAY HELLO</p>
+  <h2>Let's create a look <em>you'll love.</em></h2>
+  <p>Have a question before booking? Contact Christine's Hairven.</p>
+  <a class="button" href="https://wa.me/2349065980491" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+  <p>WhatsApp: +234 906 598 0491</p>
+</section>
+</main>
+
+<footer>
+  <div class="logo">
+    <span class="logo-icon">CH</span>
+    <span>CHRISTINE'S<br><small>HAIRVEN</small></span>
+  </div>
+  <p>Beauty • Braids • Confidence</p>
+  <small>© <span id="year"></span> Christine's Hairven</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
